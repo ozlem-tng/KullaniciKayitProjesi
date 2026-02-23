@@ -1,0 +1,101 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="text-center">
+    <!-- Hero Section -->
+    <div class="max-w-4xl mx-auto py-16">
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+            Uptime <span class="text-blue-600">Monitor</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            Web sitelerinizin ve sunucularınızın çalışma durumunu gerçek zamanlı olarak izleyin. 
+            Kesintiler hakkında anında bilgi alın.
+        </p>
+        
+        @if (User.Identity.IsAuthenticated)
+        {
+            <div class="space-x-4">
+                <a asp-controller="Dashboard" asp-action="Index" class="btn-primary text-lg px-8 py-3">
+                    Dashboard'a Git
+                </a>
+                <a asp-controller="Dashboard" asp-action="AddUptime" class="btn-secondary text-lg px-8 py-3">
+                    Yeni Uptime Ekle
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="space-x-4">
+                <a asp-controller="Auth" asp-action="Register" class="btn-primary text-lg px-8 py-3">
+                    Ücretsiz Başlayın
+                </a>
+                <a asp-controller="Auth" asp-action="Login" class="btn-secondary text-lg px-8 py-3">
+                    Giriş Yapın
+                </a>
+            </div>
+        }
+    </div>
+
+    <!-- Features Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">Özellikler</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Gerçek Zamanlı İzleme</h3>
+                    <p class="text-gray-600">
+                        Web siteleriniz 5 dakikada bir kontrol edilir ve anlık durum bilgisi alırsınız.
+                    </p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Kolay Kurulum</h3>
+                    <p class="text-gray-600">
+                        Sadece domain adınızı ekleyin, geri kalan her şeyi biz halledelim.
+                    </p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Detaylı Raporlar</h3>
+                    <p class="text-gray-600">
+                        Yanıt süreleri, durum kodları ve kesinti geçmişi ile detaylı analiz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    @if (!User.Identity.IsAuthenticated)
+    {
+        <div class="py-16 bg-blue-600">
+            <div class="max-w-4xl mx-auto text-white">
+                <h2 class="text-3xl font-bold mb-4">Hemen Başlayın</h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Web sitelerinizi izlemeye bugün başlayın. Kurulum sadece 2 dakika!
+                </p>
+                <a asp-controller="Auth" asp-action="Register" 
+                   class="bg-white text-blue-600 hover:bg-gray-100 font-medium py-3 px-8 rounded-lg transition duration-200 inline-block">
+                    Ücretsiz Hesap Oluştur
+                </a>
+            </div>
+        </div>
+    }
+</div>

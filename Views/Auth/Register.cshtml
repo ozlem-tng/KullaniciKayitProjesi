@@ -1,0 +1,74 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Kayıt Ol";
+}
+
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md w-full space-y-8">
+        <div>
+            <h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900">
+                Yeni hesap oluşturun
+            </h2>
+            <p class="mt-2 text-center text-sm text-gray-600">
+                Zaten hesabınız var mı?
+                <a asp-controller="Auth" asp-action="Login" class="font-medium text-blue-600 hover:text-blue-500">
+                    Giriş yapın
+                </a>
+            </p>
+        </div>
+        
+        <form asp-controller="Auth" asp-action="Register" method="post" class="mt-8 space-y-6">
+            <div asp-validation-summary="All" class="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-md hidden"></div>
+            
+            <div class="space-y-4">
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label asp-for="FirstName" class="block text-sm font-medium text-gray-700">Ad</label>
+                        <input asp-for="FirstName" type="text" required 
+                               class="form-input mt-1" placeholder="Adınız">
+                        <span asp-validation-for="FirstName" class="text-red-600 text-sm"></span>
+                    </div>
+                    
+                    <div>
+                        <label asp-for="LastName" class="block text-sm font-medium text-gray-700">Soyad</label>
+                        <input asp-for="LastName" type="text" required 
+                               class="form-input mt-1" placeholder="Soyadınız">
+                        <span asp-validation-for="LastName" class="text-red-600 text-sm"></span>
+                    </div>
+                </div>
+                
+                <div>
+                    <label asp-for="Email" class="block text-sm font-medium text-gray-700">Email Adresi</label>
+                    <input asp-for="Email" type="email" autocomplete="email" required 
+                           class="form-input mt-1" placeholder="ornek@email.com">
+                    <span asp-validation-for="Email" class="text-red-600 text-sm"></span>
+                </div>
+                
+                <div>
+                    <label asp-for="Password" class="block text-sm font-medium text-gray-700">Şifre</label>
+                    <input asp-for="Password" type="password" autocomplete="new-password" required 
+                           class="form-input mt-1" placeholder="En az 6 karakter">
+                    <span asp-validation-for="Password" class="text-red-600 text-sm"></span>
+                </div>
+                
+                <div>
+                    <label asp-for="ConfirmPassword" class="block text-sm font-medium text-gray-700">Şifre Tekrar</label>
+                    <input asp-for="ConfirmPassword" type="password" autocomplete="new-password" required 
+                           class="form-input mt-1" placeholder="Şifrenizi tekrar girin">
+                    <span asp-validation-for="ConfirmPassword" class="text-red-600 text-sm"></span>
+                </div>
+            </div>
+            
+            <div>
+                <button type="submit" 
+                        class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                    Kayıt Ol
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+} 

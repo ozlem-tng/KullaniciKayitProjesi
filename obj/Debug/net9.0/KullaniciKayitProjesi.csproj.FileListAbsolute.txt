@@ -1,0 +1,248 @@
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/appsettings.Development.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/appsettings.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/package-lock.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/package.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.staticwebassets.runtime.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.staticwebassets.endpoints.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.deps.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.runtimeconfig.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/KullaniciKayitProjesi.pdb
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/AWSSDK.Core.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/AWSSDK.SecurityToken.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/BCrypt.Net-Next.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/DnsClient.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/MongoDB.Bson.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/MongoDB.Driver.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/MongoDB.Driver.Core.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/MongoDB.Libmongocrypt.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/SharpCompress.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/Snappier.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/ZstdSharp.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/runtimes/linux/native/libmongocrypt.so
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/runtimes/osx/native/libmongocrypt.dylib
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/bin/Debug/net9.0/runtimes/win/native/mongocrypt.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.csproj.AssemblyReference.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.AssemblyInfoInputs.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.AssemblyInfo.cs
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.csproj.CoreCompileInputs.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.MvcApplicationPartsAssemblyInfo.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.RazorAssemblyInfo.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.RazorAssemblyInfo.cs
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.sourcelink.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/scopedcss/bundle/KullaniciKayitProjesi.styles.css
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/scopedcss/projectbundle/KullaniciKayitProjesi.bundle.scp.css
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/fez6wr3sw7-0xv14wzs71.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/pjjns5n34p-61n19gt1b8.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/f5532x2ek8-xtxxf3hu2r.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/0hjy7twjiw-bqjiyaj88i.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/yoqxrzucty-c2jlpeoesf.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/lhah9d976a-erw9l3u2r3.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/db71pay47p-aexeepp0ev.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/g58um0z1a1-d7shbmvgxk.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/nzxx3zhluo-ausgxo2sd3.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/nf0j8rgwjt-k8d9w2qqmf.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/zt99e0aea3-cosvhxvwiu.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/ic8sz9phkv-ub07r2b239.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/cs5jlf47cd-fvhpjtyr6v.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/1m1oyjbc5h-b7pk76d08c.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/7yvwz93tih-fsbi9cje9m.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/suvqu2lwi6-rzd6atqjts.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/nke6wsw3jh-ee0r1s7dh0.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/6o14quoulq-dxx9fxp4il.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/okfxv6p2l7-jd9uben2k1.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/umx06ory3s-khv3u5hwcm.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/5on1fk5pnd-r4e9w2rdcm.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/kb57hafrcd-lcd1t2u6c8.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/y2dk7kpe7f-c2oey78nd0.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/no7j0c41z4-tdbxkamptv.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/jx9uzv4yhc-j5mq2jizvt.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/dw762yeehh-06098lyss8.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/xsdyl03emd-nvvlpmu67g.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/zn9dzp98ul-s35ty4nyc5.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/5jtrk5geqp-pj5nd1wqec.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/caowy9ynqu-46ein0sx1k.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/nke4uw4c0q-v0zj4ognzu.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/tz0mjkawb7-37tfw0ft22.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/48zvnkv1oh-hrwsygsryq.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/czz0bwoeg9-pk9g2wxc8p.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/arlnl902h2-ft3s53vfgj.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/9klhdwhdic-6cfz1n2cew.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/wwn2rs412e-6pdc2jztkx.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/88tghl498l-493y06b0oq.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/db50j89x4r-iovd86k7lj.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/jnzgj6c1zn-vr1egmr9el.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/5x0lwmuflt-kbrnm935zg.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/tkbeeoilwx-jj8uyg4cgr.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/7vvphzfc82-y7v9cxd14o.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/q10bb25z5z-notf2xhcfb.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/ensxlnf8hy-h1s4sie4z3.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/fyuh9pi1p4-63fj8s7r0e.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/mipiim02cw-0j3bgjxly4.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/4kyb4sl0uv-47otxtyo56.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/g6rv1181yq-4v8eqarkd7.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/9qlnzn0umu-356vix0kms.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/c8a4qisydf-83jwlth58m.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/gdko1l8pow-mrlpezrjn3.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/efqvm80atc-lzl9nlhx6b.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/tyarjx9uft-ag7o75518u.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/wjkx9ztmmg-x0q3zqp4vz.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/em33h1r7ma-0i3buxo5is.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/ihsbfel0cy-o1o13a6vjx.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/iua3socbln-ttgo8qnofa.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/zexkdeu6i3-2z0ns9nrw6.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/x9wgrbof91-muycvpuwrr.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/47lbe1rgr0-87fc7y1x7t.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/k3yah3goia-mlv21k5csn.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/p1zvr2qy9d-9vdysq8nkb.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/wqp682erog-9vdysq8nkb.gz
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/staticwebassets.build.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/staticwebassets.development.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/Kullanic.26D4EBE2.Up2Date
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/refint/KullaniciKayitProjesi.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.pdb
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/KullaniciKayitProjesi.genruntimeconfig.cache
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/ref/KullaniciKayitProjesi.dll
+/Users/erenbaltaci/Desktop/Software /Staj/KullaniciKayitProjesi/obj/Debug/net9.0/compressed/gkaou18f8q-53wkez0wa8.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\appsettings.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\package-lock.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\package.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.staticwebassets.runtime.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.staticwebassets.endpoints.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.exe
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.deps.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.runtimeconfig.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\KullaniciKayitProjesi.pdb
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\AWSSDK.Core.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\AWSSDK.SecurityToken.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\DnsClient.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\MongoDB.Bson.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\MongoDB.Driver.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\MongoDB.Driver.Core.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\MongoDB.Libmongocrypt.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\SharpCompress.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\Snappier.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\ZstdSharp.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\runtimes\linux\native\libmongocrypt.so
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\runtimes\osx\native\libmongocrypt.dylib
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\bin\Debug\net9.0\runtimes\win\native\mongocrypt.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.csproj.AssemblyReference.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.AssemblyInfoInputs.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.AssemblyInfo.cs
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.csproj.CoreCompileInputs.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.RazorAssemblyInfo.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.RazorAssemblyInfo.cs
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.sourcelink.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\scopedcss\bundle\KullaniciKayitProjesi.styles.css
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\scopedcss\projectbundle\KullaniciKayitProjesi.bundle.scp.css
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\fez6wr3sw7-0xv14wzs71.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\gkaou18f8q-53wkez0wa8.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\pjjns5n34p-61n19gt1b8.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\f5532x2ek8-xtxxf3hu2r.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\0hjy7twjiw-bqjiyaj88i.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\yoqxrzucty-c2jlpeoesf.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\lhah9d976a-erw9l3u2r3.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\db71pay47p-aexeepp0ev.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\g58um0z1a1-d7shbmvgxk.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\nzxx3zhluo-ausgxo2sd3.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\nf0j8rgwjt-k8d9w2qqmf.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\zt99e0aea3-cosvhxvwiu.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\ic8sz9phkv-ub07r2b239.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\cs5jlf47cd-fvhpjtyr6v.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\1m1oyjbc5h-b7pk76d08c.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\7yvwz93tih-fsbi9cje9m.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\suvqu2lwi6-rzd6atqjts.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\nke6wsw3jh-ee0r1s7dh0.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\6o14quoulq-dxx9fxp4il.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\okfxv6p2l7-jd9uben2k1.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\umx06ory3s-khv3u5hwcm.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\5on1fk5pnd-r4e9w2rdcm.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\kb57hafrcd-lcd1t2u6c8.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\y2dk7kpe7f-c2oey78nd0.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\no7j0c41z4-tdbxkamptv.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\jx9uzv4yhc-j5mq2jizvt.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\dw762yeehh-06098lyss8.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\xsdyl03emd-nvvlpmu67g.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\zn9dzp98ul-s35ty4nyc5.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\5jtrk5geqp-pj5nd1wqec.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\caowy9ynqu-46ein0sx1k.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\nke4uw4c0q-v0zj4ognzu.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\tz0mjkawb7-37tfw0ft22.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\48zvnkv1oh-hrwsygsryq.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\czz0bwoeg9-pk9g2wxc8p.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\arlnl902h2-ft3s53vfgj.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\9klhdwhdic-6cfz1n2cew.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\wwn2rs412e-6pdc2jztkx.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\88tghl498l-493y06b0oq.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\db50j89x4r-iovd86k7lj.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\jnzgj6c1zn-vr1egmr9el.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\5x0lwmuflt-kbrnm935zg.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\tkbeeoilwx-jj8uyg4cgr.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\7vvphzfc82-y7v9cxd14o.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\q10bb25z5z-notf2xhcfb.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\ensxlnf8hy-h1s4sie4z3.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\fyuh9pi1p4-63fj8s7r0e.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\mipiim02cw-0j3bgjxly4.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\4kyb4sl0uv-47otxtyo56.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\g6rv1181yq-4v8eqarkd7.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\9qlnzn0umu-356vix0kms.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\c8a4qisydf-83jwlth58m.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\gdko1l8pow-mrlpezrjn3.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\efqvm80atc-lzl9nlhx6b.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\tyarjx9uft-ag7o75518u.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\wjkx9ztmmg-x0q3zqp4vz.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\em33h1r7ma-0i3buxo5is.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\ihsbfel0cy-o1o13a6vjx.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\iua3socbln-ttgo8qnofa.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\zexkdeu6i3-2z0ns9nrw6.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\x9wgrbof91-muycvpuwrr.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\47lbe1rgr0-87fc7y1x7t.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\k3yah3goia-mlv21k5csn.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\p1zvr2qy9d-q25zuvh00k.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\compressed\wqp682erog-q25zuvh00k.gz
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\Kullanic.26D4EBE2.Up2Date
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\refint\KullaniciKayitProjesi.dll
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.pdb
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\KullaniciKayitProjesi.genruntimeconfig.cache
+C:\Users\Ozlem\Desktop\KullaniciKayitProjesi\KullaniciKayitProjesi\obj\Debug\net9.0\ref\KullaniciKayitProjesi.dll

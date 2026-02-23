@@ -1,0 +1,49 @@
+@model UptimeViewModel
+@{
+    ViewData["Title"] = "Yeni Uptime Ekle";
+}
+
+<div class="max-w-md mx-auto">
+    <div class="bg-white shadow rounded-lg p-6">
+        <div class="mb-6">
+            <h1 class="text-2xl font-bold text-gray-900">Yeni Uptime Ekle</h1>
+            <p class="mt-1 text-sm text-gray-600">İzlemek istediğiniz site bilgilerini girin</p>
+        </div>
+        
+        <form asp-controller="Dashboard" asp-action="AddUptime" method="post" class="space-y-6">
+            <div asp-validation-summary="All" class="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-md hidden"></div>
+            
+            <div>
+                <label asp-for="Isim" class="block text-sm font-medium text-gray-700">Site İsmi</label>
+                <input asp-for="Isim" type="text" required 
+                       class="form-input mt-1" placeholder="Örn: Ana Web Sitesi">
+                <span asp-validation-for="Isim" class="text-red-600 text-sm"></span>
+                <p class="mt-1 text-sm text-gray-500">Bu site için tanımlayıcı bir isim girin</p>
+            </div>
+            
+            <div>
+                <label asp-for="Domain" class="block text-sm font-medium text-gray-700">Domain veya IP Adresi</label>
+                <input asp-for="Domain" type="text" required 
+                       class="form-input mt-1" placeholder="Örn: google.com veya 192.168.1.1">
+                <span asp-validation-for="Domain" class="text-red-600 text-sm"></span>
+                <p class="mt-1 text-sm text-gray-500">
+                    Domain adı (google.com) veya IP adresi (192.168.1.1) girin. 
+                    HTTP/HTTPS protokolü otomatik eklenir.
+                </p>
+            </div>
+            
+            <div class="flex justify-between">
+                <a asp-controller="Dashboard" asp-action="Index" class="btn-secondary">
+                    İptal
+                </a>
+                <button type="submit" class="btn-primary">
+                    Uptime Ekle
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+} 
