@@ -164,7 +164,10 @@ db.dropDatabase()
 
 Bu proje staj amaçlı geliştirilmiştir. İstediğiniz gibi alıp kullanabilirsiniz.
 
-## Ek Bilgi
+## Proje Hakkında
 
-Proje tamamen cursor ile claude 4 sonnet modeli ile oluşturuldu. .net öğrenmek o kadar sıkıcı geldiği için bu modeli kullanarak yarım saat içerisinde projeyi tamamladı(k).
+Bu proje, ASP.NET Core MVC ve MongoDB teknolojilerini uygulamalı olarak öğrenmek ve web tabanlı sistem izleme süreçlerini deneyimlemek amacıyla geliştirilmiştir.
+
+Geliştirme sürecinde JWT tabanlı kimlik doğrulama, background service yapısı, MongoDB entegrasyonu ve periyodik HTTP kontrolleri üzerinde çalışılmıştır.
+
 
